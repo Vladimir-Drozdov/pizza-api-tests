@@ -1,4 +1,4 @@
-# Pizza API tests
+# HW 4 Pizza API tests
 
 Автотесты для REST API учебного приложения [TestProject](https://github.com/NZRV-88/TestProject) (заказ пиццы).
 Стек: Python, pytest, requests, Allure.
